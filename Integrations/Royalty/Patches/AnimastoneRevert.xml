@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+  <!-- Animastone exists only with Royalty, so it joins the revert bill here. -->
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/RecipeDef[defName="KM_RevertInfusedLumenstone"]/ingredients/li/filter/thingDefs</xpath>
+    <value><li>KM_Animastone</li></value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/RecipeDef[defName="KM_RevertInfusedLumenstone"]/fixedIngredientFilter/thingDefs</xpath>
+    <value><li>KM_Animastone</li></value>
+  </Operation>
+</Patch>
